@@ -1,0 +1,20 @@
+name: n1mc
+version: 1.0.0
+main: pl.n1mc.N1MCPlugin
+api-version: '1.21'
+author: n1mc.pl
+description: System serc LifeSteal
+
+commands:
+  n1hearts:
+    description: Zarządzanie sercami
+    usage: /n1hearts give <serce|piekielne_serce> <nick>
+    permission: n1mc.hearts
+
+  wyplacserce:
+    description: Wypłaca serca jako przedmioty
+    usage: /wyplacserce <ilość>
+
+permissions:
+  n1mc.hearts:
+    default: op
